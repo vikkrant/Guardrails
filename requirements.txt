@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+openai
+python-dotenv
+guardrails-ai
+presidio-analyzer
+presidio-anonymizer
+nltk
+
